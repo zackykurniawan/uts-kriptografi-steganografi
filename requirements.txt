@@ -1,0 +1,5 @@
+cryptography>=50.0,<52
+numpy>=2.0,<3
+Pillow>=11.0,<14
+matplotlib>=3.9,<4
+scipy>=1.13,<2
